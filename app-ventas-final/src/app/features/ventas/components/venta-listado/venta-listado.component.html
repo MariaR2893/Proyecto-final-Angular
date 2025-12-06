@@ -1,0 +1,104 @@
+<h2>Listado de Ventas</h2>
+<div >
+<div class="row">
+
+  <!-- <div class="col-sm-7" >
+    <div [formGroup]="ventaListadoForm">
+      <div class="row">
+        <div class="col-sm-6">
+          <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre</label>
+            <input
+              type="text"
+              class="form-control"
+              formControlName="nombre"
+              id="nombre"
+              placeholder=""
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+
+  <div class="col-sm-5" style="margin-top: 15px;">
+ <!--  <button type="button" class="btn btn-primary me-2" (click)="buscar()"><i class="bi bi-search me-2"></i> Buscar</button> -->
+  <!-- <button type="button" class="btn btn-secondary me-2"(click)="list()"><i class="bi bi-x-circle me-2"></i>Limpiar</button> -->
+  <button type="button" class="btn btn-success me-2" (click)="nuevo()"><i class="bi bi-file-plus me-2"></i>Nuevo</button>
+  </div>
+</div>
+
+  <div class="row">
+  <div class="col-sm-12">
+    <table class="table">
+      <thead>
+        <tr>
+          <th scope="col">#</th>
+          <th scope="col">Fecha</th>
+          <th scope="col">cantidad</th>
+          <th scope="col">Precio</th>
+          <th scope="col">Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (venta of postsItems; track $index) {
+        <tr>
+          <th scope="row">{{ venta.id }}</th>
+          <td>{{venta.fecha}}</td>
+          <td>{{venta.cantidad}}</td>
+          <td >{{venta.precio_unitario }}</td>
+          <td>
+            <button type="button" class="btn btn-outline-info me-2"(click)="openModal(template, venta)" title="Información de la venta">
+              <i class="bi bi-folder2-open  me-2" ></i>Info
+            </button>
+            <button
+              type="button"
+              class="btn btn-outline-success me-2"
+              (click)="edit(venta)"
+            >
+              <i class="bi bi-pen me-2"></i>Modificar
+            </button>
+            <button
+              type="button"
+              class="btn btn-outline-danger me-2"
+              (click)="delete(venta)"
+            >
+              <i class="bi bi-trash3  me-2"></i>Eliminar
+            </button>
+          </td>
+        </tr>
+        }
+      </tbody>
+    </table>
+
+ <div class="row">
+  <div class="col-xs-12 col-12">
+    <pagination [totalItems]="ventas.length" (pageChanged)="pageChanged($event)"></pagination>
+  </div>
+</div>
+
+  </div>
+</div>
+</div>
+
+<ng-template #template>
+  <div class="modal-header">
+    <h4 class="modal-title pull-left">Modal</h4>
+    <button type="button" class="btn-close close pull-right" aria-label="Close" (click)="modalRef?.hide()">
+      <span aria-hidden="true" class="visually-hidden">&times;</span>
+    </button>
+  </div>
+  <div class="modal-body">
+    @if (post) {
+<div class="card">
+  <div class="card-header">Detalle Venta</div>
+  <div class="card-body">
+    <h5 class="card-title">{{post.productoId}}</h5>
+    <p class="card-text">{{post.precio_unitario}}</p>
+    <button href="#" class="btn btn-primary" (click)="modalRef?.hide()">Close</button>
+  </div>
+</div>
+}
+  </div>
+</ng-template>

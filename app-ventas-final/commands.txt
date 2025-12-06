@@ -1,0 +1,28 @@
+npm install bootstrap@v5.3.8
+
+npm install sweetalert2
+
+npm install ngx-toastr --save
+
+npm install @angular/animations --save --force
+
+
+npm install json-server
+
+npx json-server data.json
+
+
+ng add ngx-bootstrap
+
+npm install ngx-bootstrap --save
+
+
+
+
+npm i bootstrap-icons
+
+npm uninstall -g json-server
+
+npm i -g json-server@0.17.4
+npm install -g json-server@0.17.0
+npm i -g json-server@0.17.4

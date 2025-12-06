@@ -1,0 +1,49 @@
+<h2>Registro de Categoria</h2>
+<div [formGroup]="categoriaForm">
+  <div class="row">
+    <div class="col-sm-4">
+      <div class="mb-3">
+        <label for="descripcion" class="form-label">Descripcion</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="descripcion"
+          id="descripcion"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['descripcion'].invalid &&
+              (fc['descripcion'].touched || submitted)
+          }"
+        />
+        @if (fc['descripcion'].hasError('required')) {
+        <div class="invalid-feedback">La categoria es requerido.</div>
+        } @if (fc['descripcion'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          La categoria debe tener mínimo
+          {{ fc['descripcion'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['descripcion'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          La categoria debe tener como máximo
+          {{ fc['descripcion'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-sm-8">
+      <button type="button" class="btn btn-primary me-2" (click)="save()">
+        Grabar
+      </button>
+      <button type="button" class="btn btn-secondary me-2" (click)="cancelar()">
+        Cancelar
+      </button>
+    </div>
+  </div>
+</div>
+

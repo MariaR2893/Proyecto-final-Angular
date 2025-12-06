@@ -1,0 +1,98 @@
+<h2>Listado de usuarios</h2>
+<div >
+<div class="row">
+  <div class="col-sm-7" >
+    <div [formGroup]="usuarioListadoForm">
+      <div class="row">
+        <div class="col-sm-6">
+          <div class="mb-3">
+            <label for="apellidoPaterno" class="form-label">Apellido Paterno</label>
+            <input
+              type="text"
+              class="form-control"
+              formControlName="apellidoPaterno"
+              id="apellidoPaterno"
+              placeholder=""
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-5" style="margin-top: 15px;">
+  <button type="button" class="btn btn-primary me-2"(click)="buscar()"><i class="bi bi-search me-2"></i> Buscar</button>
+  <button type="button" class="btn btn-secondary me-2"(click)="list()"><i class="bi bi-x-circle me-2"></i>Limpiar</button>
+  <button type="button" class="btn btn-success me-2" (click)="nuevo()"><i class="bi bi-file-plus me-2"></i>Nuevo</button>
+  </div>
+</div>
+  <div class="row">
+  <div class="col-sm-12">
+    <table class="table">
+      <thead>
+        <tr>
+          <th scope="col">#</th>
+          <th scope="col">Dni</th>
+          <th scope="col">Nombre Completo</th>
+          <th scope="col">Correo</th>
+          <th scope="col">Telefono</th>
+          <th scope="col">Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (usuario of usuarios; track $index) {
+        <tr>
+          <th scope="row">{{usuario.id}}</th>
+          <td>{{ usuario.dni}}</td>
+          <td>{{ usuario.nombres}} {{ usuario.apellido_paterno}} {{ usuario.apellido_materno}}</td>
+          <td>{{ usuario.correo }}</td>
+           <td>{{ usuario.telefono }}</td>
+          <td>
+            <button type="button" class="btn btn-outline-info me-2" (click)="openModal(template, usuario)" title="Información del usuario">
+              <i class="bi bi-folder2-open  me-2"></i>Info
+            </button>
+            <button
+              type="button"
+              class="btn btn-outline-success me-2"
+              (click)="edit(usuario)"
+            >
+              <i class="bi bi-pen me-2"></i>Modificar
+            </button>
+            <button
+              type="button"
+              class="btn btn-outline-danger me-2"
+              (click)="delete(usuario)"
+            >
+              <i class="bi bi-trash3  me-2"></i>Eliminar
+            </button>
+          </td>
+        </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>
+</div>
+
+
+<ng-template #template>
+  <div class="modal-header">
+    <h4 class="modal-title pull-left">Modal</h4>
+    <button type="button" class="btn-close close pull-right" aria-label="Close" (click)="modalRef?.hide()">
+      <span aria-hidden="true" class="visually-hidden">&times;</span>
+    </button>
+  </div>
+  <div class="modal-body">
+    @if (post) {
+<div class="card">
+  <div class="card-header">Detalle Usuario</div>
+  <div class="card-body">
+    <h5 class="card-title">{{post.correo}}</h5>
+    <p class="card-text">{{post.telefono}}</p>
+    <p class="card-text">{{post.direccion}}</p>
+    <button href="#" class="btn btn-primary" (click)="modalRef?.hide()">Close</button>
+  </div>
+</div>
+}
+  </div>
+</ng-template>
+

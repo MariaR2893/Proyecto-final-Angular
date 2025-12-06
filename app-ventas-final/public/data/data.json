@@ -1,0 +1,357 @@
+{
+  "categorias": [
+    {
+      "id": "1",
+      "descripcion": "Laptops y Computadoras"
+    },
+    {
+      "id": "2",
+      "descripcion": "Accesorios de Cómputo"
+    },
+    {
+      "id": "3",
+      "descripcion": "Almacenamiento"
+    },
+    {
+      "id": "4",
+      "descripcion": "Smartphones y Tablets"
+    },
+    {
+      "id": "5",
+      "descripcion": "Impresoras y Escáneres"
+    },
+    {
+      "id": "6",
+      "descripcion": "Audio y Sonido"
+    },
+    {
+      "id": "7",
+      "descripcion": "Redes y Conectividad"
+    },
+    {
+      "id": "8",
+      "descripcion": "Muebles y Ergonomía"
+    },
+    {
+      "id": "9",
+      "descripcion": "Cámaras y Video"
+    },
+    {
+      "id": "10",
+      "descripcion": "Gadgets y Misceláneos"
+    },
+    {
+      "descripcion": "Memorias RAM",
+      "id": "d2d7"
+    }
+  ],
+  "productos": [
+    {
+      "nombre": "Laptop Lenovo i5",
+      "descripcion": "12GB RAM / 512GB SSD",
+      "unidad": "UND",
+      "precio": "25",
+      "categoriaId": 1,
+      "id": "1"
+    },
+    {
+      "nombre": "Laptop HP Ryzen 5",
+      "descripcion": "8GB RAM / 256GB SSD",
+      "unidad": "UND",
+      "precio": 2100,
+      "categoriaId": 1,
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "nombre": "PC Gamer Intel i7",
+      "descripcion": "RTX 3060 / 16GB RAM",
+      "unidad": "UND",
+      "precio": 5200,
+      "categoriaId": 1
+    },
+    {
+      "id": "4",
+      "nombre": "Teclado Mecánico RGB",
+      "descripcion": "Switch Red",
+      "unidad": "UND",
+      "precio": 150,
+      "categoriaId": 2
+    },
+    {
+      "id": "5",
+      "nombre": "Mouse Gamer Logitech",
+      "descripcion": "16000 DPI",
+      "unidad": "UND",
+      "precio": 250,
+      "categoriaId": 2
+    },
+    {
+      "id": "6",
+      "nombre": "Monitor LG 24\"",
+      "descripcion": "144Hz / IPS",
+      "unidad": "UND",
+      "precio": 850,
+      "categoriaId": 2
+    },
+    {
+      "id": "7",
+      "nombre": "Disco Duro 1TB",
+      "descripcion": "HDD SATA",
+      "unidad": "UND",
+      "precio": 150,
+      "categoriaId": 3
+    },
+    {
+      "id": "8",
+      "nombre": "SSD Kingston 500GB",
+      "descripcion": "NVMe",
+      "unidad": "UND",
+      "precio": 200,
+      "categoriaId": 3
+    },
+    {
+      "id": "9",
+      "nombre": "Micro SD 128GB",
+      "descripcion": "Clase 10",
+      "unidad": "UND",
+      "precio": 60,
+      "categoriaId": 3
+    },
+    {
+      "id": "10",
+      "nombre": "iPhone 14",
+      "descripcion": "128GB",
+      "unidad": "UND",
+      "precio": 4300,
+      "categoriaId": 4
+    },
+    {
+      "id": "11",
+      "nombre": "Samsung Galaxy A54",
+      "descripcion": "256GB",
+      "unidad": "UND",
+      "precio": 1600,
+      "categoriaId": 4
+    }
+  ],
+  "clientes": [
+    {
+      "id": "1",
+      "dni": "72145896",
+      "apellido_paterno": "Perez",
+      "apellido_materno": "Gomez",
+      "nombres": "Juan Carlos",
+      "correo": "juan@gmail.com",
+      "telefono": "987654321"
+    },
+    {
+      "id": "2",
+      "dni": "78459612",
+      "apellido_paterno": "Lopez",
+      "apellido_materno": "Ramirez",
+      "nombres": "Luis Alberto",
+      "correo": "lalvarez@gmail.com",
+      "telefono": "945123678"
+    },
+    {
+      "id": "3",
+      "dni": "78945612",
+      "apellido_paterno": "Torres",
+      "apellido_materno": "Diaz",
+      "nombres": "Maria Fernanda",
+      "correo": "mfer@gmail.com",
+      "telefono": "911222333"
+    },
+    {
+      "id": "4",
+      "dni": "71236598",
+      "apellido_paterno": "Gonzales",
+      "apellido_materno": "Castro",
+      "nombres": "Ruben Eduardo",
+      "correo": "ruben@gmail.com",
+      "telefono": "952014785"
+    },
+    {
+      "id": "5",
+      "dni": "79856412",
+      "apellido_paterno": "Sanchez",
+      "apellido_materno": "Paredes",
+      "nombres": "Daniel",
+      "correo": "daniel@gmail.com",
+      "telefono": "900456789"
+    },
+    {
+      "id": "6",
+      "dni": "74589631",
+      "apellido_paterno": "Flores",
+      "apellido_materno": "Quispe",
+      "nombres": "José Miguel",
+      "correo": "josef@gmail.com",
+      "telefono": "945777888"
+    },
+    {
+      "id": "7",
+      "dni": "74123589",
+      "apellido_paterno": "Rojas",
+      "apellido_materno": "Lopez",
+      "nombres": "Lucia",
+      "correo": "lucia@gmail.com",
+      "telefono": "912345654"
+    },
+    {
+      "id": "8",
+      "dni": "75963214",
+      "apellido_paterno": "Vega",
+      "apellido_materno": "Torres",
+      "nombres": "Ana Paula",
+      "correo": "anap@gmail.com",
+      "telefono": "923456154"
+    },
+    {
+      "id": "9",
+      "dni": "74589624",
+      "apellido_paterno": "Castillo",
+      "apellido_materno": "Gomez",
+      "nombres": "Carlos",
+      "correo": "carlos@gmail.com",
+      "telefono": "933145623"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "u001",
+      "dni": "72839451",
+      "apellido_paterno": "Gonzales",
+      "apellido_materno": "Ramos",
+      "direccion": "Av. Perú 1258 - Lima",
+      "nombres": "Carlos Alberto",
+      "correo": "carlos.gonzales@example.com",
+      "telefono": "987456123",
+      "usuario": "cgonzales",
+      "contraseña": "Pass123!"
+    },
+    {
+      "id": "u002",
+      "dni": "45678912",
+      "apellido_paterno": "Chavez",
+      "apellido_materno": "Torres",
+      "direccion": "Jr. Los Cedros 450 - Arequipa",
+      "nombres": "María Fernanda",
+      "correo": "maria.chavez@example.com",
+      "telefono": "912345678",
+      "usuario": "mchavez",
+      "contraseña": "Pass123!"
+    },
+    {
+      "id": "u003",
+      "dni": "81236745",
+      "apellido_paterno": "Lopez",
+      "apellido_materno": "Mendoza",
+      "direccion": "Calle Las Flores 789 - Cusco",
+      "nombres": "Juan Diego",
+      "correo": "juan.lopez@example.com",
+      "telefono": "954123789",
+      "usuario": "jlopez",
+      "contraseña": "Pass123!"
+    },
+    {
+      "dni": "10425558",
+      "apellido_paterno": "Suarez",
+      "apellido_materno": "sfsdfsfsf",
+      "nombres": "carlos",
+      "direccion": "av. lima",
+      "correo": "carlos@galaxy.edu.pe",
+      "telefono": "111111111",
+      "usuario": "admin",
+      "contraseña": "12356",
+      "id": "f2a6"
+    },
+    {
+      "id": "1d40",
+      "dni": "12345678",
+      "apellido_paterno": "Ruiz",
+      "apellido_materno": "Sanchey",
+      "nombres": "Rai",
+      "direccion": "Av. Flores de amancaes",
+      "correo": "ruiz.sanchez@yahoo.com",
+      "telefono": "978377399",
+      "usuario": "admin",
+      "contraseña": "flores123"
+    }
+  ],
+  "ventas": [
+    {
+      "id": "b1ce",
+      "fecha": "05/12/2025",
+      "clienteId": "7",
+      "productoId": "7",
+      "cantidad": "5",
+      "precio_unitario": "350.00"
+    },
+    {
+      "id": "15dc",
+      "fecha": "05/12/2025",
+      "clienteId": "6",
+      "productoId": "6",
+      "cantidad": "7",
+      "precio_unitario": "1052.00"
+    },
+    {
+      "id": "2987",
+      "fecha": "15/12/2025",
+      "clienteId": "7",
+      "productoId": "9",
+      "cantidad": "20",
+      "precio_unitario": "56.00"
+    },
+    {
+      "id": "f79a",
+      "fecha": "04/12/2025",
+      "clienteId": "5",
+      "productoId": "10",
+      "cantidad": "3",
+      "precio_unitario": "2500.00"
+    },
+    {
+      "id": "fef6",
+      "fecha": "10/12/2025",
+      "clienteId": "7",
+      "productoId": "11",
+      "cantidad": "5",
+      "precio_unitario": "2800.00"
+    },
+    {
+      "id": "c8a4",
+      "fecha": "20/11/2025",
+      "clienteId": "9",
+      "productoId": "3",
+      "cantidad": "5",
+      "precio_unitario": "6080.00"
+    },
+    {
+      "id": "a134",
+      "fecha": "04/12/2025",
+      "clienteId": "3",
+      "productoId": "4",
+      "cantidad": "10",
+      "precio_unitario": "180.00"
+    },
+    {
+      "id": "dd6a",
+      "fecha": "04/12/2025",
+      "clienteId": "5",
+      "productoId": "4",
+      "cantidad": "5",
+      "precio_unitario": "56.00"
+    },
+    {
+      "id": "5d4e",
+      "fecha": "10/12/2025",
+      "clienteId": "7",
+      "productoId": "6",
+      "cantidad": "3",
+      "precio_unitario": "5500.00"
+    }
+  ]
+}

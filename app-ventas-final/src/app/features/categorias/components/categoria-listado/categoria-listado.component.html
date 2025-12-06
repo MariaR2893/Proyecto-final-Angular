@@ -1,0 +1,89 @@
+<h2>Listado de Categorias</h2>
+<div>
+  <div class="row">
+
+<!--
+    <div class="col-sm-7">
+      <div [formGroup]="categoriaListadoForm">
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="mb-3">
+              <label for="descripcion" class="form-label">Categoria</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="descripcion"
+                id="descripcion"
+                placeholder=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+
+
+
+
+    <div class="col-sm-5" style="margin-top: 15px">
+      <!-- <button type="button" class="btn btn-primary me-2" (click)="buscar()">
+        <i class="bi bi-search me-2"></i> Buscar
+      </button> -->
+   <!--    <button type="button" class="btn btn-secondary me-2">
+        <i class="bi bi-x-circle me-2"></i>Limpiar
+      </button> -->
+      <button type="button" class="btn btn-success me-2" (click)="nuevo()">
+        <i class="bi bi-file-plus me-2"></i>Nuevo
+      </button>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-sm-12">
+      <table class="table" style="margin-top: 15px">
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Descripcion</th>
+            <th scope="col">Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (categoria of postsItems; track $index) {
+          <tr>
+            <th scope="row">{{ categoria.id }}</th>
+            <td>{{ categoria.descripcion }}</td>
+            <td>
+<!--               <button type="button" class="btn btn-outline-info me-2">
+                <i class="bi bi-folder2-open me-2"></i>Info
+              </button> -->
+              <button
+                type="button"
+                class="btn btn-outline-success me-2"
+                (click)="edit(categoria)"
+              >
+                <i class="bi bi-pen me-2"></i>Modificar
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline-danger me-2"
+                (click)="delete(categoria)"
+              >
+                <i class="bi bi-trash3 me-2"></i>Eliminar
+              </button>
+            </td>
+          </tr>
+          }
+        </tbody>
+      </table>
+
+      <div class="row">
+  <div class="col-xs-12 col-12">
+    <pagination [totalItems]="categorias.length" (pageChanged)="pageChanged($event)"></pagination>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>

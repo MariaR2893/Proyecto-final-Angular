@@ -1,0 +1,217 @@
+<h2>Registro de Clientes</h2>
+<div [formGroup]="clienteForm">
+
+  <div class="row">
+    <div class="col-sm-6">
+      <div class="mb-3">
+        <label for="dni" class="form-label">DNI</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="dni"
+          id="dni"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['dni'].invalid &&
+              (fc['dni'].touched || submitted)
+          }"
+        />
+        @if (fc['dni'].hasError('required')) {
+        <div class="invalid-feedback">El dni es requerido.</div>
+        } @if (fc['dni'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          El dni debe tener mínimo
+          {{ fc['dni'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['dni'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          El dni debe tener como máximo
+          {{ fc['dni'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-sm-6">
+      <div class="mb-3">
+        <label for="apellidoPaterno" class="form-label">Apellido Paterno</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="apellidoPaterno"
+          id="apellidoPaterno"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['apellidoPaterno'].invalid &&
+              (fc['apellidoPaterno'].touched || submitted)
+          }"
+        />
+        @if (fc['apellidoPaterno'].hasError('required')) {
+        <div class="invalid-feedback">El apellido paterno es requerido.</div>
+        } @if (fc['apellidoPaterno'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          El apellido paterno debe tener mínimo
+          {{ fc['apellidoPaterno'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['apellidoPaterno'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          El apellido paterno debe tener como máximo
+          {{ fc['apellidoPaterno'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-sm-6">
+      <div class="mb-3">
+        <label for="apellidoMaterno" class="form-label">Apellido Materno</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="apellidoMaterno"
+          id="apellidoMaterno"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['apellidoMaterno'].invalid &&
+              (fc['apellidoMaterno'].touched || submitted)
+          }"
+        />
+        @if (fc['apellidoMaterno'].hasError('required')) {
+        <div class="invalid-feedback">El apellido materno es requerido.</div>
+        } @if (fc['apellidoMaterno'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          El apellido materno debe tener mínimo
+          {{ fc['apellidoMaterno'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['apellidoMaterno'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          El apellido materno debe tener como máximo
+          {{ fc['apellidoMaterno'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-sm-6">
+      <div class="mb-3">
+        <label for="nombres" class="form-label">Nombre</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="nombres"
+          id="nombres"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['nombres'].invalid &&
+              (fc['nombres'].touched || submitted)
+          }"
+        />
+         @if (fc['nombres'].hasError('required')) {
+        <div class="invalid-feedback">El nombre es requerido.</div>
+        } @if (fc['nombres'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          El nombre debe tener mínimo
+          {{ fc['nombres'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['nombres'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          El nombre debe tener como máximo
+          {{ fc['nombres'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+
+    <div class="col-sm-3">
+      <div class="mb-3">
+        <label for="correo" class="form-label">Correo</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="correo"
+          id="correo"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['correo'].invalid &&
+              (fc['correo'].touched || submitted)
+          }"
+        />
+         @if (fc['correo'].hasError('required')) {
+        <div class="invalid-feedback">El correo es requerido.</div>
+        }@if (fc['correo'].hasError('invalidEmailFormat')) {
+        <div class="invalid-feedback">
+          El correo no tiene el formato adecuado (correo@dominio) o dominios no permitidos (gmail, hotmail)
+        </div>
+        }
+      </div>
+    </div>
+
+    <div class="col-sm-3">
+      <div class="mb-3">
+        <label for="telefono" class="form-label">Teléfono</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="telefono"
+          id="telefono"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['telefono'].invalid &&
+              (fc['telefono'].touched || submitted)
+          }"
+        />
+         @if (fc['telefono'].hasError('required')) {
+        <div class="invalid-feedback">El teléfono es requerido.</div>
+        } @if (fc['telefono'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          El teléfono debe tener mínimo
+          {{ fc['telefono'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['telefono'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          El teléfono debe tener como máximo
+          {{ fc['telefono'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+
+  <div class="row">
+    <div class="col-sm-8">
+      <button type="button" class="btn btn-primary me-2" (click)="save()">
+        <i class="bi bi-database-fill-add me-2"></i>Grabar
+      </button>
+      <button type="button" class="btn btn-secondary me-2" (click)="cancelar()">
+       <i class="bi bi-skip-backward-circle me-2"></i> Cancelar
+      </button>
+    </div>
+  </div>
+</div>
+

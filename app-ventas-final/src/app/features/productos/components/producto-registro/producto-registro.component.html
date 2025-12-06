@@ -1,0 +1,180 @@
+<h2>Registro de Producto</h2>
+<div [formGroup]="productoForm">
+  <div class="row">
+    <div class="col-sm-6">
+      <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="nombre"
+          id="nombre"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['nombre'].invalid &&
+              (fc['nombre'].touched || submitted)
+          }"
+        />
+        @if (fc['nombre'].hasError('required')) {
+        <div class="invalid-feedback">El nombre es requerido.</div>
+        } @if (fc['nombre'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          El nombre debe tener mínimo
+          {{ fc['nombre'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['nombre'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          El nombre debe tener como máximo
+          {{ fc['nombre'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-sm-6">
+      <div class="mb-3">
+        <label for="descripcion" class="form-label">Descripcion</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="descripcion"
+          id="descripcion"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['descripcion'].invalid &&
+              (fc['descripcion'].touched || submitted)
+          }"
+        />
+        @if (fc['descripcion'].hasError('required')) {
+        <div class="invalid-feedback">La descripcion es requerido.</div>
+        } @if (fc['descripcion'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          La descripcion debe tener mínimo
+          {{ fc['descripcion'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['descripcion'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          La descripcion debe tener como máximo
+          {{ fc['descripcion'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+   <div class="row">
+    <div class="col-sm-6">
+      <div class="mb-3">
+        <label for="unidad" class="form-label">Unidad</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="unidad"
+          id="unidad"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['unidad'].invalid &&
+              (fc['unidad'].touched || submitted)
+          }"
+        />
+         @if (fc['unidad'].hasError('required')) {
+        <div class="invalid-feedback">La unidad es requerido.</div>
+        } @if (fc['unidad'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          La unidad debe tener mínimo
+          {{ fc['unidad'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['unidad'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          La unidad debe tener como máximo
+          {{ fc['unidad'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-sm-6">
+      <div class="mb-3">
+        <label for="precio" class="form-label">Precio</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="precio"
+          id="precio"
+          placeholder=""
+          [ngClass]="{
+            'is-invalid':
+              fc['precio'].invalid &&
+              (fc['precio'].touched || submitted)
+          }"
+        />
+         @if (fc['precio'].hasError('required')) {
+        <div class="invalid-feedback">El precio es requerido.</div>
+        } @if (fc['precio'].hasError('minlength')) {
+        <div class="invalid-feedback">
+          El precio debe tener mínimo
+          {{ fc['precio'].errors?.['minlength']?.requiredLength }}
+          caracteres.
+        </div>
+        } @if (fc['precio'].hasError('maxlength')) {
+        <div class="invalid-feedback">
+          El precio debe tener como máximo
+          {{ fc['precio'].errors?.['maxlength']?.requiredLength }}
+          caracteres.
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+
+
+
+    <div class="row">
+    <div class="col-sm-6">
+      <div class="mb-3">
+        <label for="categoriaId" class="form-label">Categoria</label>
+        <select class="form-select"
+          formControlName="categoriaId"
+          id="categoriaId"
+          [ngClass]="{
+            'is-invalid':
+              fc['categoriaId'].invalid &&
+              (fc['categoriaId'].touched || submitted)
+          }">
+        <option value="">Seleccione</option>
+        @for (categoria of categorias; track $index) {
+          <option value={{categoria.id}}>{{categoria.descripcion}}</option>
+        }
+      </select>
+         @if (fc['categoriaId'].hasError('required')) {
+        <div class="invalid-feedback">La categoria es requerido.</div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-sm-8">
+      <button type="button" class="btn btn-primary me-2" (click)="save()">
+        <i class="bi bi-database-fill-add me-2"></i>Grabar
+      </button>
+      <button type="button" class="btn btn-secondary me-2" (click)="cancelar()">
+       <i class="bi bi-skip-backward-circle me-2"></i> Cancelar
+      </button>
+    </div>
+  </div>
+</div>
+
